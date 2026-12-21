@@ -25,3 +25,10 @@ https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLC
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzciLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTcyMTQ1MTQwMjd9
 #EXTINF:-1 tvg-logo="x" tvg-id="X", BNT 3
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzgiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zMF8xNDNfMTMzOSIsInRzIjoxNzk3MjE0OTQ0NjM0fQ
+#EXTINF:-1 tvg-logo="x" tvg-id="X", FX 
+http://23.237.104.27:8080/USA_FX/index.m3u8
+#EXTINF:-1 tvg-logo="x" tvg-id="X", FX 
+http://23.237.104.27:8080/USA_FXX/index.m3u8
+#EXTINF:-1 tvg-logo="x" tvg-id="X", FX Movie Channel
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30 (currently an upstream atm but it will be back on soon, don't worry)
+
